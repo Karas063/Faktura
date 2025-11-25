@@ -1,0 +1,9 @@
+--- FAKTURA ---
+Číslo: 1
+Datum: 01.11.2025
+Zákazník: honza
+
+Položky:
+Popis | Množství | Cena/ks | Celkem
+
+CELKEM: 0 Kč
